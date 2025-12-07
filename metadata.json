@@ -1,0 +1,5 @@
+{
+  "name": "Voxalas - Cybersecurity Expert System",
+  "description": "A rule-based knowledge agent that analyzes system facts to detect vulnerabilities and assess risk levels using the Voxalas logic engine.",
+  "requestFramePermissions": []
+}
